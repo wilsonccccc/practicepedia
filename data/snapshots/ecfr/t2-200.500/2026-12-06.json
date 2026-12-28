@@ -1,0 +1,15 @@
+{
+ "source": "ecfr",
+ "key": "t2-200.500",
+ "citation": "2 CFR § 200.500",
+ "title": "§ 200.500 Purpose.",
+ "url": "https://www.ecfr.gov/current/title-2/section-200.500",
+ "text": "§ 200.500 Purpose. \n This part sets forth standards for obtaining consistency and uniformity among Federal agencies for the audit of non-Federal entities expending Federal awards.",
+ "source_name": "eCFR (GPO bulk data)",
+ "meta": {
+  "ecfr_date": "2026-11-20",
+  "bulk_file": "https://www.govinfo.gov/bulkdata/ECFR/title-2/ECFR-title2.xml"
+ },
+ "retrieved_at": "2026-12-06T01:50:38.986Z",
+ "hash": "897e40e6099c4143a29da7ca208eefffedaac36dfa8d76c90c3e0af4a5209348"
+}

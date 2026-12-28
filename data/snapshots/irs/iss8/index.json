@@ -1,0 +1,12 @@
+{
+ "source": "irs",
+ "key": "iss8",
+ "versions": [
+  {
+   "date": "2026-12-05",
+   "hash": "ebe6ba4532544a9b0a90d6e1c3ce4f393567ccc83714462c6b3cdb6e7f989bcc",
+   "file": "2026-12-05.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

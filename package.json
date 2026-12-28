@@ -1,0 +1,39 @@
+{
+  "name": "practicepedia",
+  "version": "0.9.5",
+  "description": "PracticePedia: cited answers for US audit, tax, and accounting. A free MCP server with three parts: Audit (PCAOB, AICPA references, GAO, Uniform Guidance, SEC, Federal Audit Clearinghouse), Tax (Internal Revenue Code, Treasury Regulations, IRS guidance, Federal Register, with a dated register of 2025 law changes) and Accounting (FASB ASC and ASUs by citation, SEC Regulation S-X, SABs, EDGAR, XBRL).",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nagax-k/practicepedia.git"
+  },
+  "homepage": "https://practicepedia.ai",
+  "bugs": {
+    "url": "https://github.com/nagax-k/practicepedia/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "practicepedia": "bin/practicepedia-http.js",
+    "practicepedia-http": "bin/practicepedia-http.js",
+    "practicepedia-audit": "bin/practicepedia-audit.js",
+    "practicepedia-tax": "bin/practicepedia-tax.js",
+    "practicepedia-accounting": "bin/practicepedia-accounting.js"
+  },
+  "scripts": {
+    "test": "PRACTICEPEDIA_SNAPSHOT_DIR=test/fixtures/no-snapshots node --test test/*.test.js",
+    "live-check": "node scripts/live-check.js",
+    "snapshot": "node scripts/snapshot.mjs",
+    "snapshot:pcaob": "node scripts/snapshot.mjs --only pcaob",
+    "start": "node bin/practicepedia-audit.js",
+    "start:tax": "node bin/practicepedia-tax.js",
+    "start:accounting": "node bin/practicepedia-accounting.js",
+    "start:http": "node bin/practicepedia-http.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  }
+}

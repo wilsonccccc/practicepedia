@@ -1,0 +1,12 @@
+{
+ "source": "ecfr",
+ "key": "t26-1.41-4",
+ "versions": [
+  {
+   "date": "2026-12-06",
+   "hash": "39fc5629fc489811bcbac0a9f76e56f66cfd0d5758b3f6a0af6c58535bdf675b",
+   "file": "2026-12-06.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

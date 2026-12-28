@@ -1,0 +1,15 @@
+{
+ "source": "ecfr",
+ "key": "t2-200.303",
+ "citation": "2 CFR § 200.303",
+ "title": "§ 200.303 Internal controls.",
+ "url": "https://www.ecfr.gov/current/title-2/section-200.303",
+ "text": "§ 200.303 Internal controls. \n The recipient and subrecipient must:\n\n (a) Establish, document, and maintain effective internal control over the Federal award that provides reasonable assurance that the recipient or subrecipient is managing the Federal award in compliance with Federal statutes, regulations, and the terms and conditions of the Federal award. These internal controls should align with the guidance in “Standards for Internal Control in the Federal Government” issued by the Comptroller General of the United States or the “Internal Control-Integrated Framework” issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO).\n\n (b) Comply with the U.S. Constitution, Federal statutes, regulations, and the terms and conditions of the Federal award.\n\n (c) Evaluate and monitor the recipient's or subrecipient's compliance with statutes, regulations, and the terms and conditions of Federal awards.\n\n (d) Take prompt action when instances of noncompliance are identified.\n\n (e) Take reasonable cybersecurity and other measures to safeguard information including protected personally identifiable information (PII) and other types of information. This also includes information the Federal agency or pass-through entity designates as sensitive or other information the recipient or subrecipient considers sensitive and is consistent with applicable Federal, State, local, and tribal laws regarding privacy and responsibility over confidentiality.",
+ "source_name": "eCFR (GPO bulk data)",
+ "meta": {
+  "ecfr_date": "2026-11-20",
+  "bulk_file": "https://www.govinfo.gov/bulkdata/ECFR/title-2/ECFR-title2.xml"
+ },
+ "retrieved_at": "2026-12-06T03:35:56.944Z",
+ "hash": "ee0f302f8b4571b822dbc16af1ccc5f62baeb4fa92d24197cd5d61039ca6a66a"
+}

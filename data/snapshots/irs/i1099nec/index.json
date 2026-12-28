@@ -1,0 +1,12 @@
+{
+ "source": "irs",
+ "key": "i1099nec",
+ "versions": [
+  {
+   "date": "2026-12-06",
+   "hash": "07d09521fab7c892eeebd678fc26fad8c93fdc4542cfe9c6b0e9a6be378f99f6",
+   "file": "2026-12-06.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

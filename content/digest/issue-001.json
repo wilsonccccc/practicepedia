@@ -1,0 +1,108 @@
+{
+  "number": 1,
+  "title": "Clearly trivial is doing a lot of work",
+  "published": "2026-12-09",
+  "intro": "Ten pieces from the last few weeks, so Monday's reading is shorter. Audit drew the most paper, tax got a credit that does not start until 2027, and accounting got crypto again plus a look at the rest of the FASB queue.",
+  "items": [
+    {
+      "id": "sec-bd-crypto-responsibility",
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "source": "SEC",
+      "author": "U.S. Securities and Exchange Commission",
+      "published": "2026-12-08",
+      "tags": ["accounting", "audit"],
+      "summary": "The Commission wants a written path for broker-dealers that custody tokenized securities and crypto that is not a security, covering net capital and customer protection. Chairman Paul S. Atkins called it \"a clear pathway for broker-dealers to custody non-security crypto assets.\" Comments stay open for 60 days after the Federal Register prints the release. If a client keeps tokens at a broker-dealer, this proposal is the haircut and the reserve account."
+    },
+    {
+      "id": "joa-sec-bd-crypto",
+      "title": "SEC proposes crypto framework for broker-dealer financial responsibility",
+      "url": "https://www.journalofaccountancy.com/news/2026/dec/sec-proposes-crypto-framework-for-broker-dealer-financial-responsibility/",
+      "source": "Journal of Accountancy",
+      "author": "Bryan Strickland",
+      "published": "2026-12-08",
+      "tags": ["accounting", "audit"],
+      "summary": "Bryan Strickland's note is the version you can hand someone who will not open the proposing release. It tracks the same December 8 package: net capital, customer protection, and the books-and-records updates. Use his piece to brief the team, and cite the SEC release when the words have to be exact. The comment clock starts at Federal Register publication, which has not happened just because the press release did."
+    },
+    {
+      "id": "joa-fasb-crypto-transfers",
+      "title": "FASB proposal includes accounting for cryptoasset transfers and lending",
+      "url": "https://www.journalofaccountancy.com/news/2026/dec/fasb-proposal-includes-accounting-for-cryptoasset-transfers-and-lending/",
+      "source": "Journal of Accountancy",
+      "author": "Bryan Strickland",
+      "published": "2026-12-07",
+      "tags": ["accounting"],
+      "summary": "Strickland reports a proposed ASU on crypto transfers and lending, with comments through February 5. As he describes it, transfers of digital assets that are financial assets would follow the existing transfers guidance, and some tokens that only deliver another in-scope token would come under Subtopic 350-60. Lending and wrapping are where clients get inventive. This is the exposure draft that asks you to stop improvising those entries."
+    },
+    {
+      "id": "kpmg-fasb-agenda",
+      "title": "FASB actions agenda feedback in project pipeline",
+      "url": "https://kpmg.com/us/en/frv/reference-library/2026-aicpa-conference-current-sec-pcaob-developments/aicpa26-fasb-sessions.html",
+      "source": "KPMG Financial Reporting View",
+      "author": "KPMG",
+      "published": "2026-12-07",
+      "tags": ["accounting"],
+      "summary": "KPMG's note from the AICPA conference is a pipeline, not a standard. Equity-method comments are due January 11, 2027, indexation comments January 4, and the crypto-transfer draft February 5. Kimber Bascom, the firm's deputy chief accountant, writes that \"even targeted changes are shaped in the details.\" The comment windows are the work."
+    },
+    {
+      "id": "joa-scholarship-credit",
+      "title": "IRS, Treasury provide guidance as scholarship tax credit launch nears",
+      "url": "https://www.journalofaccountancy.com/news/2026/dec/irs-treasury-provide-guidance-as-scholarship-tax-credit-launch-nears/",
+      "source": "Journal of Accountancy",
+      "author": "Martha Waggoner",
+      "published": "2026-12-04",
+      "tags": ["tax"],
+      "summary": "Martha Waggoner takes the federal scholarship credit from the employer's chair: after-tax payroll deductions, a Form W-4 adjustment, and matching gifts that do not increase the employee's credit. She also flags Revenue Procedure 2026-39, which sets 2027 household income limits for the scholarships. A nonprofit that wants to grant those scholarships still has to land on a state's list. The portal is the starting line."
+    },
+    {
+      "id": "pcaob-clearly-trivial",
+      "title": "PCAOB Publishes Staff Guidance on Accumulating Identified Misstatements",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-on-accumulating-identified-misstatements",
+      "source": "PCAOB",
+      "author": "PCAOB",
+      "published": "2026-12-03",
+      "tags": ["audit"],
+      "summary": "This is staff guidance, not a new standard, and the release says so. \"Clearly trivial\" is not a softer way to say \"not material,\" and a misstatement above a de minimis number can still be trivial when its nature and circumstances say so. Chairman Demetrios (Jim) Logothetis said the note should help auditors work \"while maintaining the rigor investors expect.\" Write down the approach, because a spreadsheet cutoff is not a conclusion."
+    },
+    {
+      "id": "irs-scholarship-credit",
+      "title": "IRS announces new resources for the Federal Scholarship Tax Credit",
+      "url": "https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit",
+      "source": "IRS",
+      "author": "Internal Revenue Service",
+      "published": "2026-12-02",
+      "tags": ["tax"],
+      "summary": "IR-2026-147 opens the scholarship-granting organization portal, which went live November 30, and points employers to payroll-deduction FAQs. The credit is up to $1,700 a person for contributions starting January 1, 2027, and it is nonrefundable. Frank J. Bisignano, the IRS chief executive, said it \"creates new opportunities for taxpayers to support educational scholarships.\" Contributions made in 2026 do not qualify, which is the sentence for the client email."
+    },
+    {
+      "id": "joa-bd-inspections",
+      "title": "PCAOB proposal would end inspections of some broker-dealer audits",
+      "url": "https://www.journalofaccountancy.com/news/2026/nov/pcaob-proposal-would-end-inspections-of-some-broker-dealer-audits/",
+      "source": "Journal of Accountancy",
+      "author": "Bryan Strickland",
+      "published": "2026-11-20",
+      "tags": ["audit"],
+      "summary": "Strickland's November 20 piece is the plain-language version of the broker-dealer inspection proposal, including the split between firms that audit more than 10 compliance-report broker-dealers and firms that audit fewer. He also notes a five-year strategic plan published the same day. Brief the team from his article. Cite the PCAOB release if you are writing a comment letter."
+    },
+    {
+      "id": "pcaob-bd-inspection-proposal",
+      "title": "PCAOB Requests Comment on Proposal to Establish Permanent Inspection Program for Auditors of Broker-Dealers",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-requests-comment-on-proposal-to-establish-permanent-inspection-program-for-auditors-of-broker-dealers",
+      "source": "PCAOB",
+      "author": "PCAOB",
+      "published": "2026-11-19",
+      "tags": ["audit"],
+      "summary": "The broker-dealer inspection program has been interim since 2011. This proposal would make it permanent and aim it at auditors of compliance-report filers, the firms that hold customer cash or securities. Practices limited to exemption-report filers would leave the inspection program and the registration requirement that comes with it. Comments are due January 19, 2027."
+    },
+    {
+      "id": "pcaob-comfort-letters",
+      "title": "PCAOB Seeks Stakeholder Feedback on Proposal to Update Rules Related to Auditor Comfort Letters",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-seeks-stakeholder-feedback-on-proposal-to-update-rules-related-to-auditor-comfort-letters",
+      "source": "PCAOB",
+      "author": "PCAOB",
+      "published": "2026-11-03",
+      "tags": ["audit"],
+      "summary": "AS 6101 still stops negative assurance in a comfort letter 135 days after the last audit or review, which is a clumsy fit for a winter offering. The proposal would tie that window to the next required SEC filing instead. Chairman Logothetis said the choice to give negative assurance \"remains solely a matter of the auditor's professional judgment.\" Comments are due January 4, 2027."
+    }
+  ]
+}

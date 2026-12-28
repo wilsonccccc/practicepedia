@@ -1,0 +1,12 @@
+{
+ "source": "ecfr",
+ "key": "t26-1.170A-13",
+ "versions": [
+  {
+   "date": "2026-12-06",
+   "hash": "5e2d6eb5558010cc001073011c4f385b505cccf079bef3efdaaf4e5870d17607",
+   "file": "2026-12-06.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

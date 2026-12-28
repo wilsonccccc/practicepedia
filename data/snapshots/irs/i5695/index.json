@@ -1,0 +1,17 @@
+{
+ "source": "irs",
+ "key": "i5695",
+ "versions": [
+  {
+   "date": "2026-12-05",
+   "hash": "7c54c93f6ec406d0548ab657b570cdee7fbefd12deb191cbc12cf581aededfb2",
+   "file": "2026-12-05.json"
+  },
+  {
+   "date": "2026-12-16",
+   "hash": "8cf34d1299caa8fc7b5a319a4ca6256e4ca5c787422633688da8640a390f8743",
+   "file": "2026-12-16.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

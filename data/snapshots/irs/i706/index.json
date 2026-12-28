@@ -1,0 +1,12 @@
+{
+ "source": "irs",
+ "key": "i706",
+ "versions": [
+  {
+   "date": "2026-12-05",
+   "hash": "61f0acc8a27aa42df8cc5f0722d366f739b0b0491b04921c09db0356796ea448",
+   "file": "2026-12-05.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

@@ -1,0 +1,12 @@
+{
+ "source": "usc",
+ "key": "t26-s512",
+ "versions": [
+  {
+   "date": "2026-12-06",
+   "hash": "85dfbc07876d09d9e2c66984f437c107c50aba671f5a327ba5659225e2e39868",
+   "file": "2026-12-06.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

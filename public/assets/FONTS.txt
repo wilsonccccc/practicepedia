@@ -1,0 +1,5 @@
+Geist, Inter, and Newsreader are self-hosted under the SIL Open Font License 1.1.
+Geist is the UI face: it is the closest open match to the proprietary grotesque used by the reference site.
+Geist: https://github.com/vercel/geist-font
+Inter: https://github.com/rsms/inter
+Newsreader: https://github.com/productiontype/Newsreader

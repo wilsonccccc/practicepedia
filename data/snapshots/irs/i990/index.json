@@ -1,0 +1,12 @@
+{
+ "source": "irs",
+ "key": "i990",
+ "versions": [
+  {
+   "date": "2026-12-05",
+   "hash": "ead992de760c658645b803f534bc8169245e0ee28bbca4a814014ce6a0f660bc",
+   "file": "2026-12-05.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

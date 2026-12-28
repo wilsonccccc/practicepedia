@@ -1,0 +1,42 @@
+# PracticePedia on Render: one Node web service serving the site and MCP.
+# Paths are relative to the repository root.
+services:
+  - type: web
+    name: practicepedia
+    runtime: node
+    region: virginia
+    plan: starter
+    branch: main
+    buildCommand: npm ci --omit=dev
+    startCommand: node bin/practicepedia-http.js
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: CITE_BASE_PATH
+        value: ""
+      - key: CITE_RATE_LIMIT_PER_MINUTE
+        value: "60"
+      - key: CITE_RATE_LIMIT_GLOBAL_PER_MINUTE
+        value: "600"
+      - key: CITE_CLIENT_IP_SOURCE
+        value: xff-first
+      - key: SOURCE_MCP_USER_AGENT
+        sync: false
+      - key: JEV_API_KEY
+        sync: false
+      - key: CITE_JEV_PER_IP_PER_MINUTE
+        value: "10"
+      - key: CITE_JEV_PER_DAY
+        value: "1000"
+      - key: FAC_API_KEY
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: CITE_USAGE_IP_SALT
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false

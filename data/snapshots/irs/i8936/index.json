@@ -1,0 +1,12 @@
+{
+ "source": "irs",
+ "key": "i8936",
+ "versions": [
+  {
+   "date": "2026-12-05",
+   "hash": "224af79bfa7228db2430d3b1bef40b4886afe739b816a1ba7bc4fcee2c086e64",
+   "file": "2026-12-05.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

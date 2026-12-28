@@ -1,0 +1,12 @@
+{
+ "source": "irs",
+ "key": "p587",
+ "versions": [
+  {
+   "date": "2026-12-05",
+   "hash": "b6dd13a12eb212998a1566baa30c7175b7c32cb5feeddb65a55b0d95d6063728",
+   "file": "2026-12-05.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

@@ -1,0 +1,12 @@
+{
+ "source": "irs",
+ "key": "p526",
+ "versions": [
+  {
+   "date": "2026-12-05",
+   "hash": "9c42cb2b1738749ce475fa0612a0cda9798f65618e27df3598753d862ab25c7b",
+   "file": "2026-12-05.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

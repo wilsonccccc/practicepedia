@@ -1,0 +1,12 @@
+{
+ "source": "irs",
+ "key": "p505",
+ "versions": [
+  {
+   "date": "2026-12-05",
+   "hash": "7168872824f6ff3293bba4e5f0c8fa42f4a521af9d3574a9cf2f8cd955e94759",
+   "file": "2026-12-05.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

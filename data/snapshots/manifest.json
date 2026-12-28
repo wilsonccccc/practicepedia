@@ -1,0 +1,1315 @@
+{
+ "runs": [
+  {
+   "date": "2026-12-05",
+   "started_at": "2026-12-05T23:08:11.057Z",
+   "user_agent": "PracticePedia snapshot (hello@practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "AS 1000: HTTP 403",
+      "AS 1101: HTTP 403",
+      "AS 1105: HTTP 403",
+      "pcaobus.org refused this machine; stopped after three tries."
+     ],
+     "failed_count": 4
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "HTTP 404"
+     ],
+     "failed_count": 1
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "2 CFR § 200.500: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.501: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.502: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.503: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.504: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.505: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.506: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.507: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.508: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.509: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.510: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.511: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.512: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.513: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.514: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.515: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.516: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.517: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.518: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.519: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml"
+     ],
+     "failed_count": 51
+    },
+    "irs": {
+     "new": 37,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "IRS Publication 15-A: HTTP 404",
+      "IRS Publication 1779: HTTP 404",
+      "Instructions for Form 1099-NEC: HTTP 404",
+      "Instructions for Form 1040: HTTP 404"
+     ],
+     "failed_count": 4
+    }
+   },
+   "finished_at": "2026-12-05T23:09:16.191Z"
+  },
+  {
+   "date": "2026-12-05",
+   "started_at": "2026-12-05T23:09:31.881Z",
+   "user_agent": "PracticePedia snapshot (hello@practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 45,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "AS 1000: HTTP 403",
+      "AS 1206: HTTP 403",
+      "AS 1305: HTTP 403",
+      "AS 1310: HTTP 404",
+      "AS 2101: HTTP 404",
+      "AS 2503: HTTP 404",
+      "AS 2605: HTTP 404",
+      "AS 2815: HTTP 404"
+     ],
+     "failed_count": 8
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "HTTP 404"
+     ],
+     "failed_count": 1
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "2 CFR § 200.500: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.501: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.502: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.503: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.504: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.505: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.506: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.507: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.508: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.509: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.510: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.511: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.512: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.513: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.514: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.515: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.516: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.517: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.518: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml",
+      "2 CFR § 200.519: robots.txt asks agents not to fetch /api/versioner/v1/full/2026-12-03/title-2.xml"
+     ],
+     "failed_count": 51
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 37,
+     "failed": [
+      "IRS Publication 15-A: HTTP 404",
+      "IRS Publication 1779: HTTP 404",
+      "Instructions for Form 1099-NEC: HTTP 404",
+      "Instructions for Form 1040: HTTP 404"
+     ],
+     "failed_count": 4
+    }
+   },
+   "finished_at": "2026-12-05T23:11:52.019Z"
+  },
+  {
+   "date": "2026-12-06",
+   "started_at": "2026-12-06T01:50:32.581Z",
+   "user_agent": "PracticePedia snapshot (hello@practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "AS 1000: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000",
+      "AS 1101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1101",
+      "AS 1105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105",
+      "pcaobus.org refused this machine; stopped after three tries."
+     ],
+     "failed_count": 4
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "OLRC download page: HTTP 404 for https://uscode.house.gov/download/download.html",
+      "OLRC download page: HTTP 404 for https://uscode.house.gov/download/download.shtml"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 3,
+     "changed": 0,
+     "same": 37,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-06T01:51:38.181Z"
+  },
+  {
+   "date": "2026-12-06",
+   "started_at": "2026-12-06T03:09:54.165Z",
+   "user_agent": "PracticePedia snapshot (hello@practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 1,
+     "changed": 0,
+     "same": 29,
+     "failed": [
+      "PCAOB standards index: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards (server cloudflare)",
+      "AS 1000: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000; no other page for it on the standards index",
+      "AS 1206: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206; no other page for it on the standards index",
+      "AS 1215: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1215 (server cloudflare)",
+      "AS 1220: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1220 (server cloudflare)",
+      "AS 1310: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1310 (server cloudflare)",
+      "AS 2101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2101 (server cloudflare)",
+      "AS 2310: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2310 (server cloudflare)",
+      "AS 2315: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315 (server cloudflare)",
+      "AS 2410: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2410 (server cloudflare)",
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2605: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2605; no other page for it on the standards index",
+      "AS 2701: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2701 (server cloudflare)",
+      "AS 2710: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2710 (server cloudflare)",
+      "AS 2805: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2805 (server cloudflare)",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index",
+      "AS 2820: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2820 (server cloudflare)",
+      "AS 2901: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2901 (server cloudflare)",
+      "AS 2905: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2905 (server cloudflare)",
+      "AS 3105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS3105 (server cloudflare)",
+      "AS 3315: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS3315 (server cloudflare)",
+      "AS 3320: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS3320 (server cloudflare)",
+      "AS 4101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS4101 (server cloudflare)",
+      "AS 6105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS6105 (server cloudflare)"
+     ],
+     "failed_count": 24
+    },
+    "usc": {
+     "new": 66,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc26@119-149.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc26@119-149.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 44,
+     "changed": 0,
+     "same": 6,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-06T03:37:13.072Z"
+  },
+  {
+   "date": "2026-12-07",
+   "started_at": "2026-12-07T00:09:25.842Z",
+   "user_agent": "PracticePedia snapshot (hello@practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 4,
+     "changed": 0,
+     "same": 41,
+     "failed": [
+      "AS 1206: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206; HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/as-1206-dividing-responsibility-for-the-audit-with-another-accounting-firm (server cloudflare)",
+      "AS 2415: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2415 (server cloudflare)",
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2705: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2705 (server cloudflare)",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index",
+      "AS 3110: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS3110 (server cloudflare)",
+      "AS 3320: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS3320 (server cloudflare)",
+      "AS 6105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS6105 (server cloudflare)"
+     ],
+     "failed_count": 8
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc26@119-149.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc26@119-149.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-07T00:24:42.705Z"
+  },
+  {
+   "date": "2026-12-07",
+   "started_at": "2026-12-07T20:24:54.439Z",
+   "user_agent": "PracticePedia snapshot (hello@practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 1,
+     "changed": 0,
+     "same": 33,
+     "failed": [
+      "AS 1000: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000 (server cloudflare)",
+      "AS 1101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1101 (server cloudflare)",
+      "AS 1105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105 (server cloudflare)",
+      "AS 1201: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1201 (server cloudflare)",
+      "AS 1210: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1210 (server cloudflare)",
+      "AS 1215: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1215 (server cloudflare)",
+      "AS 1301: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1301 (server cloudflare)",
+      "AS 1305: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1305 (server cloudflare)",
+      "AS 1310: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1310; HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/as-1310--notification-of-termination-of-the-auditor-issuer-relationship-(effective-on-12-15-2025) (server cloudflare)",
+      "AS 2110: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2110 (server cloudflare)",
+      "AS 2301: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2301 (server cloudflare)",
+      "AS 2310: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2310 (server cloudflare)",
+      "AS 2405: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2405 (server cloudflare)",
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2610: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2610 (server cloudflare)",
+      "AS 2701: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2701 (server cloudflare)",
+      "AS 2815: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815 (server cloudflare)",
+      "AS 4105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS4105 (server cloudflare)",
+      "AS 6101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS6101 (server cloudflare)"
+     ],
+     "failed_count": 19
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc26@119-149.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc26@119-149.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-07T20:56:13.106Z"
+  },
+  {
+   "date": "2026-12-08",
+   "started_at": "2026-12-08T17:32:08.323Z",
+   "user_agent": "PracticePedia snapshot (hello@practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "AS 1000: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000 (server cloudflare)",
+      "AS 1101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1101 (server cloudflare)",
+      "AS 1105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105 (server cloudflare)",
+      "AS 1201: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1201 (server cloudflare)",
+      "AS 1206: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206 (server cloudflare)",
+      "pcaobus.org refused five pages in a row, each after a pause; stopped. 0 pages were saved before that."
+     ],
+     "failed_count": 6
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-08T17:40:47.865Z"
+  },
+  {
+   "date": "2026-12-09",
+   "started_at": "2026-12-09T14:41:14.905Z",
+   "user_agent": "PracticePedia snapshot (hello@practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 2,
+     "failed": [
+      "AS 1000: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000 (server cloudflare)",
+      "AS 1105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105 (server cloudflare)",
+      "AS 1201: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1201 (server cloudflare)",
+      "AS 1206: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206; HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/as-1206-dividing-responsibility-for-the-audit-with-another-accounting-firm (server cloudflare)",
+      "AS 1215: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1215 (server cloudflare)",
+      "AS 1220: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1220 (server cloudflare)",
+      "AS 1301: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1301 (server cloudflare)",
+      "AS 1305: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1305 (server cloudflare)",
+      "AS 1310: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1310 (server cloudflare)",
+      "pcaobus.org refused five pages in a row, each after a pause; stopped. 2 pages were saved before that."
+     ],
+     "failed_count": 10
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-09T14:54:09.950Z"
+  },
+  {
+   "date": "2026-12-10",
+   "started_at": "2026-12-10T14:54:25.691Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "AS 1000: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000 (server cloudflare)",
+      "AS 1101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1101 (server cloudflare)",
+      "AS 1105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105 (server cloudflare)",
+      "AS 1201: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1201 (server cloudflare)",
+      "AS 1206: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206 (server cloudflare)",
+      "pcaobus.org refused five pages in a row, each after a pause; stopped. 0 pages were saved before that."
+     ],
+     "failed_count": 6
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-10T15:03:11.876Z"
+  },
+  {
+   "date": "2026-12-11",
+   "started_at": "2026-12-11T14:03:29.780Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "PCAOB standards index: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards (server cloudflare)",
+      "AS 1000: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000; no other page for it on the standards index",
+      "AS 1101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1101 (server cloudflare)",
+      "AS 1105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105 (server cloudflare)",
+      "AS 1201: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1201 (server cloudflare)",
+      "AS 1206: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206 (server cloudflare)",
+      "AS 1210: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1210 (server cloudflare)",
+      "pcaobus.org refused five pages in a row, each after a pause; stopped. 0 pages were saved before that."
+     ],
+     "failed_count": 8
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-11T14:12:54.500Z"
+  },
+  {
+   "date": "2026-12-12",
+   "started_at": "2026-12-12T14:13:04.232Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "AS 1000: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000 (server cloudflare)",
+      "AS 1101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1101 (server cloudflare)",
+      "AS 1105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105 (server cloudflare)",
+      "AS 1201: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1201 (server cloudflare)",
+      "AS 1206: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206 (server cloudflare)",
+      "pcaobus.org refused five pages in a row, each after a pause; stopped. 0 pages were saved before that."
+     ],
+     "failed_count": 6
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-12T14:21:48.119Z"
+  },
+  {
+   "date": "2026-12-13",
+   "started_at": "2026-12-13T14:21:53.858Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 1,
+     "failed": [
+      "AS 1000: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000 (server cloudflare)",
+      "AS 1101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1101 (server cloudflare)",
+      "AS 1105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105 (server cloudflare)",
+      "AS 1206: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206 (server cloudflare)",
+      "AS 1210: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1210 (server cloudflare)",
+      "AS 1215: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1215 (server cloudflare)",
+      "AS 1220: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1220 (server cloudflare)",
+      "AS 1301: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1301 (server cloudflare)",
+      "pcaobus.org refused five pages in a row, each after a pause; stopped. 1 pages were saved before that."
+     ],
+     "failed_count": 9
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-13T14:35:59.038Z"
+  },
+  {
+   "date": "2026-12-14",
+   "started_at": "2026-12-14T14:09:30.973Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "AS 1000: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000 (server cloudflare)",
+      "AS 1101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1101 (server cloudflare)",
+      "AS 1105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105 (server cloudflare)",
+      "AS 1201: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1201 (server cloudflare)",
+      "AS 1206: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206 (server cloudflare)",
+      "pcaobus.org refused five pages in a row, each after a pause; stopped. 0 pages were saved before that."
+     ],
+     "failed_count": 6
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-14T14:18:13.799Z"
+  },
+  {
+   "date": "2026-12-15",
+   "started_at": "2026-12-15T14:18:48.977Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 0,
+     "failed": [
+      "AS 1000: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000 (server cloudflare)",
+      "AS 1101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1101 (server cloudflare)",
+      "AS 1105: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105 (server cloudflare)",
+      "AS 1201: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1201 (server cloudflare)",
+      "AS 1206: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206 (server cloudflare)",
+      "pcaobus.org refused five pages in a row, each after a pause; stopped. 0 pages were saved before that."
+     ],
+     "failed_count": 6
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-15T14:27:35.701Z"
+  },
+  {
+   "date": "2026-12-16",
+   "started_at": "2026-12-16T14:37:26.275Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 7,
+     "same": 37,
+     "failed": [
+      "AS 1000: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000; HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/as-1000--general-responsibilities-of-the-auditor-in-conducting-an-audit (server cloudflare)",
+      "AS 2101: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2101; HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/as-2101-audit-planning-2022 (server cloudflare)",
+      "AS 2301: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2301 (server cloudflare)",
+      "AS 2501: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2501 (server cloudflare)",
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index",
+      "AS 2901: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2901; HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/as-2901--responding-to-engagement-deficiencies-after-issuance-of-the-auditor-s-report (server cloudflare)",
+      "AS 3101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101 (server cloudflare)",
+      "AS 6101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS6101 (server cloudflare)"
+     ],
+     "failed_count": 9
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 2,
+     "same": 38,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-16T14:51:16.645Z"
+  },
+  {
+   "date": "2026-12-17",
+   "started_at": "2026-12-17T14:51:22.925Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 1,
+     "same": 19,
+     "failed": [
+      "PCAOB standards index: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards (server cloudflare)",
+      "AS 1000: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1000; no other page for it on the standards index",
+      "AS 1101: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1101 (server cloudflare)",
+      "AS 1206: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1206; no other page for it on the standards index",
+      "AS 1215: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1215 (server cloudflare)",
+      "AS 1310: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS1310 (server cloudflare)",
+      "AS 2110: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2110 (server cloudflare)",
+      "AS 2301: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2301 (server cloudflare)",
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2601: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2601 (server cloudflare)",
+      "AS 2605: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2605; no other page for it on the standards index",
+      "AS 2610: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2610 (server cloudflare)",
+      "AS 2701: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2701 (server cloudflare)",
+      "AS 2705: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2705 (server cloudflare)",
+      "AS 2801: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2801 (server cloudflare)",
+      "AS 2805: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2805 (server cloudflare)",
+      "AS 2810: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2810 (server cloudflare)",
+      "AS 2815: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815 (server cloudflare)",
+      "AS 2820: HTTP 403 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2820 (server cloudflare)",
+      "pcaobus.org refused five pages in a row, each after a pause; stopped. 20 pages were saved before that."
+     ],
+     "failed_count": 20
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 2,
+     "same": 38,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-17T15:16:03.730Z"
+  },
+  {
+   "date": "2026-12-18",
+   "started_at": "2026-12-18T14:16:09.964Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 7,
+     "same": 44,
+     "failed": [
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index"
+     ],
+     "failed_count": 2
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-18T14:22:24.514Z"
+  },
+  {
+   "date": "2026-12-19",
+   "started_at": "2026-12-19T14:22:31.112Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 51,
+     "failed": [
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index"
+     ],
+     "failed_count": 2
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-19T14:28:44.976Z"
+  },
+  {
+   "date": "2026-12-20",
+   "started_at": "2026-12-20T18:34:27.409Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 51,
+     "failed": [
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index"
+     ],
+     "failed_count": 2
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-20T18:40:41.276Z"
+  },
+  {
+   "date": "2026-12-21",
+   "started_at": "2026-12-21T15:18:46.765Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 51,
+     "failed": [
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index"
+     ],
+     "failed_count": 2
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-21T15:25:01.072Z"
+  },
+  {
+   "date": "2026-12-22",
+   "started_at": "2026-12-22T14:25:08.349Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 51,
+     "failed": [
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index"
+     ],
+     "failed_count": 2
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-22T14:31:21.323Z"
+  },
+  {
+   "date": "2026-12-23",
+   "started_at": "2026-12-23T14:31:27.946Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 51,
+     "failed": [
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index"
+     ],
+     "failed_count": 2
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-23T14:37:40.811Z"
+  },
+  {
+   "date": "2026-12-24",
+   "started_at": "2026-12-24T14:37:47.721Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 51,
+     "failed": [
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index"
+     ],
+     "failed_count": 2
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-24T14:44:02.270Z"
+  },
+  {
+   "date": "2026-12-25",
+   "started_at": "2026-12-25T14:42:24.726Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 51,
+     "failed": [
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index"
+     ],
+     "failed_count": 2
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-25T14:48:38.442Z"
+  },
+  {
+   "date": "2026-12-26",
+   "started_at": "2026-12-26T14:49:26.938Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 51,
+     "failed": [
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index"
+     ],
+     "failed_count": 2
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-26T14:55:57.057Z"
+  },
+  {
+   "date": "2026-12-27",
+   "started_at": "2026-12-27T14:56:26.165Z",
+   "user_agent": "PracticePedia (hello@practicepedia.ai; +https://practicepedia.ai)",
+   "sources": {
+    "pcaob": {
+     "new": 0,
+     "changed": 0,
+     "same": 51,
+     "failed": [
+      "AS 2503: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2503; no other page for it on the standards index",
+      "AS 2815: HTTP 404 for https://pcaobus.org/oversight/standards/auditing-standards/details/AS2815; no other page for it on the standards index"
+     ],
+     "failed_count": 2
+    },
+    "usc": {
+     "new": 0,
+     "changed": 0,
+     "same": 66,
+     "failed": [
+      "IRC § 1400Z-1: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip",
+      "IRC § 1400Z-2: not in https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc26@119-162not155.zip"
+     ],
+     "failed_count": 2
+    },
+    "ecfr": {
+     "new": 0,
+     "changed": 0,
+     "same": 50,
+     "failed": [
+      "2 CFR § 200.506: No text to save for ecfr t2-200.506"
+     ],
+     "failed_count": 1
+    },
+    "irs": {
+     "new": 0,
+     "changed": 0,
+     "same": 40,
+     "failed": [],
+     "failed_count": 0
+    }
+   },
+   "finished_at": "2026-12-27T15:02:39.721Z"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "source": "irs",
+ "key": "i1040",
+ "versions": [
+  {
+   "date": "2026-12-06",
+   "hash": "dc7f10bbd18b00cc5620b5992c142b4e22d63c53b928395916c767d1323cf4d8",
+   "file": "2026-12-06.json"
+  }
+ ],
+ "last_checked": "2026-12-27"
+}

@@ -42,14 +42,16 @@ async function call(factory, name, args) {
   return Array.isArray(data) ? data : { error: r.isError, ...data };
 }
 
-test('version 0.9.5 is reported by every part, the combined server and package.json', async () => {
-  assert.equal(VERSION, '0.9.5');
+test('version 0.9.6 is reported by every part, the combined server and package.json', async () => {
+  assert.equal(VERSION, '0.9.6');
   assert.equal(pkg.version, VERSION);
   assert.equal(pkg.name, 'practicepedia');
+  assert.equal(pkg.license, 'AGPL-3.0-only');
+  assert.match(typeof pkg.repository === 'string' ? pkg.repository : pkg.repository.url, /^https:\/\/github\.com\/nagax-k\/practicepedia(\.git)?$/);
   for (const f of [citeTax, citeAudit, citeAccounting]) {
     const client = await connect(f);
     const info = client.getServerVersion();
-    assert.equal(info.version, '0.9.5');
+    assert.equal(info.version, '0.9.6');
     assert.match(info.name, /^practicepedia-/);
     assert.match(info.title, /^PracticePedia: /);
     assert.equal(info.websiteUrl, 'https://practicepedia.ai');
@@ -57,11 +59,11 @@ test('version 0.9.5 is reported by every part, the combined server and package.j
     assert.doesNotMatch(client.getInstructions(), /parentOrganization/);
     const r = await client.callTool({ name: 'verify_citation', arguments: {} });
     const data = JSON.parse(r.content[0].text);
-    assert.equal(data.version, '0.9.5');
+    assert.equal(data.version, '0.9.6');
     assert.ok('commit' in data);
   }
   const all = await connect(citeAll);
-    assert.equal(all.getServerVersion().version, '0.9.5');
+    assert.equal(all.getServerVersion().version, '0.9.6');
   assert.equal(all.getServerVersion().name, 'practicepedia');
   assert.equal(all.getServerVersion().title, 'PracticePedia');
   assert.match(all.getInstructions(), /audit_, tax_, or accounting_/);

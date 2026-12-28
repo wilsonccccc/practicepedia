@@ -16,7 +16,7 @@ import * as pcaob from '../sources/pcaob.js';
 import { PCAOB_RETIRED } from '../domains/audit-register.js';
 import { CANONICAL_ORIGIN, TAGLINE } from '../domains/country.js';
 
-export const VERSION = '0.9.5';
+export const VERSION = '0.9.6';
 /** The git commit this build came from (Render sets RENDER_GIT_COMMIT), so anyone can tell which build is live. */
 export const BUILD_COMMIT = (process.env.RENDER_GIT_COMMIT || process.env.CITE_BUILD_COMMIT || '').slice(0, 7) || null;
 

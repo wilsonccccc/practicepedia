@@ -92,7 +92,7 @@ test('accounting status covers one ASU and the whole year', async () => {
 test('verify_citation with no citation lists the sources and version', async () => {
   const client = await connect(citeTax);
   const r = await call(client, 'verify_citation', {});
-  assert.equal(r.version, '0.9.5');
+  assert.equal(r.version, '0.9.6');
   assert.ok(r.sources.length >= 6);
 });
 

@@ -126,6 +126,7 @@ test('search suggestions, the page alias, and a missing article follow the encyc
     assert.match(html, /Not yet written/);
     assert.match(html, /Suggest article/);
     assert.match(html, /Maintained by Claude, ChatGPT, Grok, Gemini and overseen by <a href="https:\/\/www\.linkedin\.com\/in\/ca-k-nagaraju" rel="noopener" target="_blank">Naga Kethavath<\/a>/);
+    assert.match(html, /Open source \(<a href="https:\/\/github\.com\/nagax-k\/practicepedia\/blob\/main\/LICENSE" target="_blank" rel="noopener">AGPL-3\.0<\/a>\) on <a href="https:\/\/github\.com\/nagax-k\/practicepedia" target="_blank" rel="noopener">GitHub<\/a>/);
     assert.doesNotMatch(html, /A product of/);
     const home = await fetch(base + '/', { headers: { Accept: 'text/html' } });
     const page = await home.text();

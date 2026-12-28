@@ -1,6 +1,6 @@
 // Encyclopedia pages: home, article, search, sign-in, and account.
 
-import { CANONICAL_ORIGIN, TAGLINE } from './domains/country.js';
+import { CANONICAL_ORIGIN } from './domains/country.js';
 import { VERSION } from './core/server.js';
 import { escapeHtml } from './blog.js';
 import { designPage } from './design-pages.js';
@@ -88,7 +88,7 @@ export async function renderWikiHome({ edits = [], views = new Map() } = {}) {
   <section class="hero-gp wrap">
     <div class="hero-copy">
       <h1>PracticePedia <span class="badge">v${escapeHtml(VERSION)}</span></h1>
-      <p class="hero-tag">${escapeHtml(TAGLINE)}</p>
+      <p class="hero-tag">Cited answers for US audit, tax, and accounting.</p>
       <form class="search gp-search" action="/search" method="get" role="search">
         <span class="mag" aria-hidden="true"></span>
         <label class="sr" for="q">Search the saved sources</label>

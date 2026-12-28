@@ -47,7 +47,7 @@ test('health answers at /health and under the base path, listing the endpoints',
     assert.equal(h.status, 'ok');
     assert.equal(h.access, 'free, no account');
     assert.equal(h.name, 'PracticePedia');
-    assert.equal(h.version, '0.9.5');
+    assert.equal(h.version, '0.9.6');
     assert.ok('commit' in h);
     assert.deepEqual(h.endpoints, { all: '/cite/mcp', audit: '/cite/audit/mcp', tax: '/cite/tax/mcp', accounting: '/cite/accounting/mcp' });
   }

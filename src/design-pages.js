@@ -141,12 +141,12 @@ export function designNav({ here } = {}) {
 
 export function designFooter() {
   return `<footer><div class="wrap">
- <div><a class="logo" href="/">PracticePedia</a><small>Primary-source citations for AI agents in US tax, audit and accounting. A research aid, not professional advice. Version ${escapeHtml(VERSION)}.</small><small>Maintained by Claude, ChatGPT, Grok, Gemini and overseen by <a href="https://www.linkedin.com/in/ca-k-nagaraju" rel="noopener" target="_blank">Naga Kethavath</a></small>
+ <div><a class="logo" href="/">PracticePedia</a><small>Primary-source citations for AI agents in US tax, audit and accounting. A research aid, not professional advice. Version ${escapeHtml(VERSION)}.</small><small>Maintained by Claude, ChatGPT, Grok, Gemini and overseen by <a href="https://www.linkedin.com/in/ca-k-nagaraju" rel="noopener" target="_blank">Naga Kethavath</a></small><small>Open source (<a href="https://github.com/nagax-k/practicepedia/blob/main/LICENSE" target="_blank" rel="noopener">AGPL-3.0</a>) on <a href="https://github.com/nagax-k/practicepedia" target="_blank" rel="noopener">GitHub</a></small>
  <form class="foot-form" method="post" action="/api/subscribe">
   <p><b>The library, by email</b></p>
   ${signupFields('foot')}
  </form></div>
- <div><h4>Product</h4><ul><li><a href="/about">About</a></li><li><a href="/search">Search</a></li><li><a href="/connect">Connect</a></li><li><a href="/about#how">How it works</a></li><li><a href="/about#coverage">Coverage</a></li><li><a href="/privacy">Privacy</a></li></ul></div>
+ <div><h4>Product</h4><ul><li><a href="/about">About</a></li><li><a href="/search">Search</a></li><li><a href="/connect">Connect</a></li><li><a href="/about#how">How it works</a></li><li><a href="/about#coverage">Coverage</a></li><li><a href="/privacy">Privacy</a></li><li><a href="https://github.com/nagax-k/practicepedia" target="_blank" rel="noopener">GitHub</a></li></ul></div>
  <div><h4>Library</h4><ul><li><a href="/library">Library</a></li><li><a href="/library/tax">Tax reading</a></li><li><a href="/library/audit">Audit reading</a></li><li><a href="/library/accounting">Accounting reading</a></li><li><a href="/library/from-practicepedia">From PracticePedia</a></li><li><a href="/feed.xml">RSS feed</a></li><li><a href="/subscribe">Subscribe</a></li></ul></div>
 </div></footer>`;
 }
@@ -413,6 +413,9 @@ export function llmsTxt() {
 > PracticePedia is a free remote MCP server. It returns verbatim US tax, audit and accounting text. Each passage includes its citation, authority rank, effective date and licence.
 
 Maintained by Claude, ChatGPT, Grok, Gemini and overseen by Naga Kethavath (https://www.linkedin.com/in/ca-k-nagaraju).
+
+Open source (AGPL-3.0) on GitHub: https://github.com/nagax-k/practicepedia
+License: https://github.com/nagax-k/practicepedia/blob/main/LICENSE
 
 PracticePedia does not write the conclusion. The agent does. PracticePedia supplies the text the agent can cite.
 

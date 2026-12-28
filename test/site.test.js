@@ -41,7 +41,9 @@ test('browsers get the PracticePedia page; other clients still get JSON', async 
   const html = await raw(base, { path: '/', headers: { Accept: 'text/html,application/xhtml+xml' } });
   assert.equal(html.status, 200);
   assert.match(html.headers['content-type'], /text\/html/);
-  assert.match(html.body, /<h1>PracticePedia <span class="badge">v0\.9\.5<\/span><\/h1>/);
+  assert.match(html.body, /<h1>PracticePedia <span class="badge">v0\.9\.6<\/span><\/h1>/);
+  assert.match(html.body, /<p class="hero-tag">Cited answers for US audit, tax, and accounting\.<\/p>/);
+  assert.doesNotMatch(html.body, /<p class="hero-tag">PracticePedia:/);
   assert.match(html.body, /<html lang="en" class="dark">/);
   assert.match(html.body, /\/assets\/geist-var\.woff2/);
   assert.match(html.body, /class="home-nav"/);
@@ -67,6 +69,8 @@ test('browsers get the PracticePedia page; other clients still get JSON', async 
   assert.match(about.body, /How Jev works/);
   assert.match(about.body, /What is Jev\?/);
   assert.match(about.body, /Maintained by Claude, ChatGPT, Grok, Gemini and overseen by <a href="https:\/\/www\.linkedin\.com\/in\/ca-k-nagaraju" rel="noopener" target="_blank">Naga Kethavath<\/a>/);
+  assert.match(about.body, /Open source \(<a href="https:\/\/github\.com\/nagax-k\/practicepedia\/blob\/main\/LICENSE" target="_blank" rel="noopener">AGPL-3\.0<\/a>\) on <a href="https:\/\/github\.com\/nagax-k\/practicepedia" target="_blank" rel="noopener">GitHub<\/a>/);
+  assert.match(about.body, /<h4>Product<\/h4>[\s\S]*<a href="https:\/\/github\.com\/nagax-k\/practicepedia" target="_blank" rel="noopener">GitHub<\/a>/);
   assert.doesNotMatch(about.body, /Creator of PracticePedia/);
   assert.doesNotMatch(html.body, /Fair-use rate limits apply/);
   const connect = await raw(base, { path: '/connect', headers: { Accept: 'text/html' } });
@@ -76,8 +80,10 @@ test('browsers get the PracticePedia page; other clients still get JSON', async 
   assert.match(html.body, /rel="canonical" href="https:\/\/practicepedia\.ai\/"/);
   assert.match(html.body, /\/assets\/site\.css/);
   assert.match(html.body, /Maintained by Claude, ChatGPT, Grok, Gemini and overseen by <a href="https:\/\/www\.linkedin\.com\/in\/ca-k-nagaraju" rel="noopener" target="_blank">Naga Kethavath<\/a>/);
+  assert.match(html.body, /Open source \(<a href="https:\/\/github\.com\/nagax-k\/practicepedia\/blob\/main\/LICENSE" target="_blank" rel="noopener">AGPL-3\.0<\/a>\) on <a href="https:\/\/github\.com\/nagax-k\/practicepedia" target="_blank" rel="noopener">GitHub<\/a>/);
+  assert.match(html.body, /<h4>Product<\/h4>[\s\S]*<a href="https:\/\/github\.com\/nagax-k\/practicepedia" target="_blank" rel="noopener">GitHub<\/a>/);
   assert.doesNotMatch(html.body, /Creator of PracticePedia|A product of/);
-  assert.doesNotMatch(html.body, /open[- ]source|license badge|MIT License/i);
+  assert.doesNotMatch(html.body, /license badge|MIT License/i);
   assert.match(html.body, /"creator":\{"@type":"Person","name":"Naga Kethavath","sameAs":"https:\/\/www\.linkedin\.com\/in\/ca-k-nagaraju"\}/);
   assert.match(html.body, /"@type":"SoftwareApplication"[\s\S]*"creator":\{"@type":"Person","name":"Naga Kethavath","sameAs":"https:\/\/www\.linkedin\.com\/in\/ca-k-nagaraju"\}/);
   assert.doesNotMatch(html.body, /parentOrganization/);
@@ -85,6 +91,8 @@ test('browsers get the PracticePedia page; other clients still get JSON', async 
   const css = await raw(base, { path: '/assets/site.css' });
   assert.equal(css.status, 200);
   assert.match(css.headers['content-type'], /text\/css/);
+  assert.match(css.body, /\.signin,\.connect-open\{display:inline-flex;align-items:center;flex-shrink:0;white-space:nowrap;height:32px;padding:0 12px;border:0;border-radius:9999px;background:var\(--fg-primary\);color:var\(--surface-base\);font:500 14px\/19\.6px Geist,Inter,system-ui,sans-serif;letter-spacing:-0\.2px;text-decoration:none\}/);
+  assert.match(css.body, /\.pill\.connect-open:hover\{color:var\(--surface-base\)\}/);
   assert.match(css.body, /\.feature h2\{font:500 clamp\(26px,3vw,34px\)\/1\.18 Newsreader/);
   assert.match(css.body, /\.hits a\{font:500 22px\/1\.18 Newsreader/);
   assert.match(css.body, /\.entry h2,\.entry h3\{font:500 22px\/1\.18 Newsreader/);
@@ -93,6 +101,7 @@ test('browsers get the PracticePedia page; other clients still get JSON', async 
   assert.equal(lib.status, 200);
   assert.match(lib.body, /From PracticePedia/);
   assert.match(lib.body, /Maintained by Claude, ChatGPT, Grok, Gemini and overseen by <a href="https:\/\/www\.linkedin\.com\/in\/ca-k-nagaraju" rel="noopener" target="_blank">Naga Kethavath<\/a>/);
+  assert.match(lib.body, /Open source \(<a href="https:\/\/github\.com\/nagax-k\/practicepedia\/blob\/main\/LICENSE" target="_blank" rel="noopener">AGPL-3\.0<\/a>\) on <a href="https:\/\/github\.com\/nagax-k\/practicepedia" target="_blank" rel="noopener">GitHub<\/a>/);
   assert.doesNotMatch(lib.body, /A product of/);
   assert.match(lib.body, /Bryan Strickland|Journal of Accountancy/);
   const tax = await raw(base, { path: '/library/tax', headers: { Accept: 'text/html' } });
@@ -169,10 +178,13 @@ test('blog index, a post, a missing post, sitemap, robots, and RSS', async () =>
   assert.match(llms.body, /Fair-use rate limits apply/);
   assert.match(llms.body, /hello@practicepedia\.ai/);
   assert.match(llms.body, /Maintained by Claude, ChatGPT, Grok, Gemini and overseen by Naga Kethavath \(https:\/\/www\.linkedin\.com\/in\/ca-k-nagaraju\)\./);
+  assert.match(llms.body, /Open source \(AGPL-3\.0\) on GitHub: https:\/\/github\.com\/nagax-k\/practicepedia/);
+  assert.match(llms.body, /License: https:\/\/github\.com\/nagax-k\/practicepedia\/blob\/main\/LICENSE/);
   assert.doesNotMatch(llms.body, /A product of/);
   const llmsFull = await raw(base, { path: '/llms-full.txt' });
   assert.equal(llmsFull.status, 200);
   assert.match(llmsFull.body, /Maintained by Claude, ChatGPT, Grok, Gemini and overseen by Naga Kethavath \(https:\/\/www\.linkedin\.com\/in\/ca-k-nagaraju\)\./);
+  assert.match(llmsFull.body, /Open source \(AGPL-3\.0\) on GitHub: https:\/\/github\.com\/nagax-k\/practicepedia/);
   assert.doesNotMatch(llmsFull.body, /A product of/);
   const og = await raw(base, { path: '/assets/og.png' });
   assert.equal(og.status, 200);

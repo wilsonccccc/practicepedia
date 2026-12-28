@@ -86,7 +86,9 @@ nav .wrap,header.top{display:flex;align-items:center;gap:12px;height:56px;max-wi
 .nav-end,header.top nav{display:flex;align-items:center;gap:4px;margin-left:auto}
 .pill{display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:9999px;font:500 14px/19.6px Geist,Inter,system-ui,sans-serif;letter-spacing:-0.2px;color:var(--fg-secondary);text-decoration:none}
 .pill:hover{color:var(--fg-primary)}
-.signin{display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:9999px;background:var(--fg-primary);color:var(--surface-base);font:500 14px/19.6px Geist,Inter,system-ui,sans-serif;letter-spacing:-0.2px;text-decoration:none}
+.signin,.connect-open{display:inline-flex;align-items:center;flex-shrink:0;white-space:nowrap;height:32px;padding:0 12px;border:0;border-radius:9999px;background:var(--fg-primary);color:var(--surface-base);font:500 14px/19.6px Geist,Inter,system-ui,sans-serif;letter-spacing:-0.2px;text-decoration:none}
+.connect-open{cursor:pointer}
+.pill.connect-open:hover{color:var(--surface-base)}
 .signin[hidden],.account-menu[hidden],.suggest[hidden]{display:none}
 .theme{width:32px;height:32px;padding:0;border:0;border-radius:9999px;background:transparent;color:var(--fg-secondary);font:500 12px Geist,Inter,system-ui,sans-serif;cursor:pointer}
 .header-search,.gp-search{position:relative}

@@ -128,6 +128,7 @@ ${body}
   <p>PracticePedia. Free, no account. Cited passages for US audit, tax, and accounting.</p>
   <p>A research aid, not professional advice. Confirm the text and the date in force. <a href="/privacy">Privacy</a></p>
   <p>Maintained by Claude, ChatGPT, Grok, Gemini and overseen by <a href="https://www.linkedin.com/in/ca-k-nagaraju" rel="noopener" target="_blank">Naga Kethavath</a></p>
+  <p>Open source (<a href="https://github.com/nagax-k/practicepedia/blob/main/LICENSE" target="_blank" rel="noopener">AGPL-3.0</a>) on <a href="https://github.com/nagax-k/practicepedia" target="_blank" rel="noopener">GitHub</a></p>
 </footer>
 <script src="/assets/site.js"></script><script>init()</script>
 </body>

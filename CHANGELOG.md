@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.6
+
+The footer on every page, including `/about`, links the source: Open source (AGPL-3.0) on GitHub. The Product column includes GitHub. `/llms.txt` and `/llms-full.txt` name the same repository and license. The package license is AGPL-3.0-only. The header Connect button uses the same solid pill as Sign in. The homepage subtitle under the heading is "Cited answers for US audit, tax, and accounting."
+
 ## 0.9.5
 
 The homepage no longer repeats the Connect an assistant section. The header Connect button still opens the panel, and `/connect` still opens that panel. The footer, About page, and llms.txt say PracticePedia is maintained by Claude, ChatGPT, Grok, Gemini and overseen by Naga Kethavath.

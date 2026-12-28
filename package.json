@@ -1,6 +1,6 @@
 {
   "name": "practicepedia",
-  "version": "0.9.5",
+  "version": "0.9.6",
   "description": "PracticePedia: cited answers for US audit, tax, and accounting. A free MCP server with three parts: Audit (PCAOB, AICPA references, GAO, Uniform Guidance, SEC, Federal Audit Clearinghouse), Tax (Internal Revenue Code, Treasury Regulations, IRS guidance, Federal Register, with a dated register of 2025 law changes) and Accounting (FASB ASC and ASUs by citation, SEC Regulation S-X, SABs, EDGAR, XBRL).",
   "type": "module",
   "license": "AGPL-3.0-only",

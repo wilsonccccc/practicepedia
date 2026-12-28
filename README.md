@@ -1,5 +1,7 @@
 # PracticePedia
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nagax-k-practicepedia-0e7b7a3c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nagax-k-practicepedia-0e7b7a3c)
+
 PracticePedia is a free primary-source citation wiki and MCP server for US tax, audit, and accounting. It returns passages and citations from published US sources. It does not write the conclusion.
 
 Live site: [https://practicepedia.ai](https://practicepedia.ai)
